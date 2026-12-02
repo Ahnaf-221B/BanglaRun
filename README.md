@@ -4,6 +4,8 @@ A Temple-Run-style endless runner built for a Computer Graphics course project,
 using **C++17**, **OpenGL (fixed-function pipeline)**, and **GLUT/freeglut**.
 Runs and debugs directly from **VS Code**.
 
+![Temple Dash 3D gameplay](images/3_play.png)
+
 ## Features
 
 - **Choose your runner**: 3 original, fictional football-inspired characters
