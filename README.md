@@ -1,4 +1,4 @@
-# Temple Dash 3D
+# Bangla Run 3D
 
 A Temple-Run-style endless runner built for a Computer Graphics course project,
 using **C++17**, **OpenGL (fixed-function pipeline)**, and **GLUT/freeglut**.
