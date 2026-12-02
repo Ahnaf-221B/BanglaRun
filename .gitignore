@@ -1,0 +1,7 @@
+build/
+game
+game.exe
+*.o
+leaderboard.txt
+build_web/
+node_modules/
